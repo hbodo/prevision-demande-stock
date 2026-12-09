@@ -1,0 +1,21 @@
+[project]
+name = "sidf"
+version = "0.1.0"
+description = "Prévision de la demande et décision de réapprovisionnement par MILP (Store Item Demand Forecasting)"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "jupyter>=1.1.1",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.3",
+    "pandas>=3.0.6",
+    "pulp[highs]>=4.3.1",
+    "scikit-learn>=1.9.1",
+]
+
+[project.scripts]
+sidf = "sidf:main"
+
+[build-system]
+requires = ["uv_build>=0.12.9,<0.13.0"]
+build-backend = "uv_build"
