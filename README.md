@@ -50,7 +50,7 @@ Le projet utilise [uv](https://docs.astral.sh/uv/) pour gérer l'environnement P
 Le noyau à utiliser est celui de l'environnement du projet (`.venv`).
 
    
-## Plan
+## Démarche
  
 1. Exploration de la série 
 2. Prévision déterministe 
@@ -161,7 +161,7 @@ La même procédure est appliquée avec la prévision du modèle et avec celle d
  
 Avec la prévision du modèle, le coût est inférieur de 22 %. Le gain vient presque entièrement des ventes perdues. La baseline recopie 2016 et sous-estime la demande de 2017 : elle garde un peu moins de stock, mais manque plus souvent de produits.
  
-Il reste 38 ventes perdues. Le MILP suppose que les ventes seront égales aux prévisions : il planifie de vider le stock juste avant chaque livraison, sans réserve. Les jours où la demande réelle dépasse la prévision, il manque des produits. C'est l'objet du prolongement 5.
+Il reste 38 ventes perdues. Le MILP suppose que les ventes seront égales aux prévisions : il planifie de vider le stock juste avant chaque livraison, sans réserve. Les jours où la demande réelle dépasse la prévision, il manque des produits. 
  
 ## Outils
  
